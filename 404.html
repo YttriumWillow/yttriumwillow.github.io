@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <title>YttriumWillow</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fafafa;
+      --fg: #1a1a1a;
+      --muted: #666;
+      --card-bg: #ffffff;
+      --border: #e5e5e5;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111113;
+        --fg: #f0f0f0;
+        --muted: #9a9a9a;
+        --card-bg: #1a1a1d;
+        --border: #2c2c30;
+        --accent: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      width: 100%;
+      max-width: 420px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+    }
+    p {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .links {
+      display: grid;
+      gap: 12px;
+    }
+    a.card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 20px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: inherit;
+      text-decoration: none;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    a.card:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    a.card:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .label { font-weight: 600; font-size: 1rem; }
+    .url { display: block; color: var(--muted); font-size: 0.85rem; font-weight: 400; }
+    .arrow { color: var(--muted); font-size: 1.1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>YttriumWillow</h1>
+    <p>这里的旧内容已下线，请前往以下地址找我：</p>
+    <div class="links">
+      <a class="card" href="https://github.com/YttriumWillow" target="_blank" rel="noopener noreferrer">
+        <span>
+          <span class="label">GitHub</span>
+          <span class="url">github.com/YttriumWillow</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="card" href="https://yttriumwillow.top/" target="_blank" rel="noopener noreferrer">
+        <span>
+          <span class="label">个人网站</span>
+          <span class="url">yttriumwillow.top</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
